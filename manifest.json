@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "回关筛选助手 · X",
+  "version": "1.2.2",
+  "description": "随手动滚动汇总 X 关注列表，筛选未显示回关标记的账号，逐个打开主页核实。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}
